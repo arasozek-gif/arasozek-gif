@@ -15,10 +15,6 @@ Son dönemde işte karşılaştığım sorunlar için yapay zekâ destekli geli�
 | **[VERIDEO Hesap Temizleyici](https://github.com/arasozek-gif/windows-mail-account-remover)** | Bir Windows bilgisayarda kalan Gmail ve Microsoft hesap izlerini bulup seçilenleri silen araç. | Ücretsiz · açık kaynak |
 | **[VERIDEO Kasa](https://github.com/arasozek-gif/verideo-kasa)** | Küçük işletmeler için barkodlu satış, stok, gün sonu raporu ve etiket basma uygulaması (Android). | Ücretsiz · açık kaynak |
 
-### Projelerimde kullanılan teknolojiler
-
-C# / .NET · Python · JavaScript / TypeScript · React Native (Expo) · PostgreSQL · SQLite · Windows hizmetleri · ONVIF / RTSP
-
 ### İletişim
 
 - E-posta: arasozek@gmail.com
@@ -39,10 +35,6 @@ Recently I have started building my own software with AI-assisted development to
 | **[VERIDEO Network Inventory](https://github.com/arasozek-gif/network-device-scanner)** | A Windows program that finds the devices on a local network, groups them by type and exports an Excel inventory. | Free · open source |
 | **[VERIDEO Account Cleaner](https://github.com/arasozek-gif/windows-mail-account-remover)** | Finds the Gmail and Microsoft account traces left on a Windows computer and deletes the selected ones. | Free · open source |
 | **[VERIDEO Kasa](https://github.com/arasozek-gif/verideo-kasa)** | Barcode sales, stock, end-of-day reports and label printing for small shops (Android). | Free · open source |
-
-### Technologies used in my projects
-
-C# / .NET · Python · JavaScript / TypeScript · React Native (Expo) · PostgreSQL · SQLite · Windows services · ONVIF / RTSP
 
 ### Contact
 

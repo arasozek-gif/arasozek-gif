@@ -1,6 +1,8 @@
 ## Merhaba, ben Aras Özek
 
-Büyük bir üretim tesisinde güvenlik kamera sistemleri üzerinde çalışıyorum. Sahada karşılaştığım sorunları çözmek için yazılım geliştiriyorum: kameraların gerçekten çalıştığını doğrulayan izleme sistemleri, ağ envanteri ve günlük işleri kolaylaştıran araçlar.
+22 yıldır büyük bir üretim tesisinde çalışıyorum. İlk 5 yıl güvenlik görevlisiydim, son 17 yıldır da tesisin güvenlik kamerası sistemlerinden sorumlu teknisyenim. Bu sistemleri hem sahada kullanan hem de bakımını yapan taraftan tanıyorum.
+
+Son dönemde işte karşılaştığım sorunlar için yapay zekâ destekli geliştirme araçlarıyla kendi yazılımlarımı yazıyorum. Kameraların gerçekten çalışıp çalışmadığını her gün kontrol eden bir izleme programı, ağdaki cihazları listeleyen bir envanter aracı ve günlük işleri kolaylaştıran küçük programlar geliştirdim.
 
 *[English below](#hello-im-aras-özek)*
 
@@ -25,7 +27,9 @@ C# / .NET · Python · JavaScript / TypeScript · React Native (Expo) · Postgre
 
 ## Hello, I'm Aras Özek
 
-I work on security camera systems at a large manufacturing site. I build software to solve the problems I meet in the field: monitoring systems that verify cameras really work, network inventory, and tools that make daily work easier.
+I have worked at a large manufacturing site for 22 years: the first 5 as a security guard, and the last 17 as the technician responsible for the site's security camera systems. I know these systems both as someone who uses them in the field and as the person who maintains them.
+
+Recently I have started building my own software with AI-assisted development tools to solve problems I run into at work: a monitoring program that checks every day whether cameras really work, a tool that lists the devices on a network, and small programs that make daily work easier.
 
 ### Projects
 
